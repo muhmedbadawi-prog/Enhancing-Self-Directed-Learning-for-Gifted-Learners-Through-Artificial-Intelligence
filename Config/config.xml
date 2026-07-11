@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AESDLConfig>
+    <Gemini>
+        <!-- Paste your Gemini API key here. Never commit a real key to source control. -->
+        <ApiKey>YOUR_GEMINI_API_KEY_HERE</ApiKey>
+        <Model>gemini-2.0-flash</Model>
+        <Temperature>0.4</Temperature>
+    </Gemini>
+    <ILM>
+        <!-- Mastery threshold on the SDL 0-50 scale (Section 5.4.2) -->
+        <MasteryThreshold>35</MasteryThreshold>
+    </ILM>
+    <WebServices>
+        <!-- Optional remote logging endpoint. Leave empty to log locally only
+             (Data\last_session_log.json and Data\System_Logs.csv). -->
+        <SessionLogEndpoint></SessionLogEndpoint>
+    </WebServices>
+    <Localization>
+        <DefaultLanguage>Arabic</DefaultLanguage>
+    </Localization>
+</AESDLConfig>
